@@ -22,19 +22,19 @@ List of geometrical objects. First object on the list should be the simulation d
 + ```"name"```: Unique name.
 + ```"insideOf"```: Name of the object this object is inside of. "None" if this is the simulation domain object.
 + ```"location"```: [x,y,z] location vector.
-+ ```"type"```: Type of object. [Geometrical objects](geom-objects)
-+ ```"material"```: Name of the material this object is made of. [Material types](material-types)
++ ```"type"```: Type of object. [Geometrical objects](Geometrical-objects)
++ ```"material"```: Name of the material this object is made of. [Material types](Material-types)
 
 #### Optional parameters for all geometrical objects
 
-+ ```"surfaceProperties"```: List of surface properties. They require "type" and "name".  [Surface Properties](surfaceproperties_json)
-+ ```"detectors"```: List of detectors. They require "type" and "name" and "insideOf".  [Detectors](detectors)
++ ```"surfaceProperties"```: List of surface properties. They require "type" and "name".  [Surface Properties](Surface-properties)
++ ```"detectors"```: List of detectors. They require "type" and "name" and "insideOf".  [Detectors](Detectors)
 
 
 ## ```materials```
 
 + ```"name"```: Unique name.
-+ ```"type"```: Type of object. [Material objects](material-types)
++ ```"type"```: Type of object. [Material objects](Material-types)
 
 
 
@@ -45,7 +45,7 @@ List of sources that can emit rays
 + ```"name"```: Unique name.
 + ```"insideOf"```: Name of the object this object is inside of.
 + ```"rays"```: Number of rays the source emits.
-+ ```"type"```: Type of object. [source objects](source-objects)
++ ```"type"```: Type of object. [source objects](Source-objects)
 + ```"wavelengths"```: [...] List of wavelengths the source emits.
 + ```"intensities"```: [...] List of intensities.
 
